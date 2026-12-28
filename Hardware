@@ -1,1 +1,14 @@
+## Hardware Components
 
+### ESP32 DevKit V1
+![ESP32](hardware/components/esp32.jpg)
+
+### RC522 RFID Reader
+![RC522](hardware/components/rc522.jpg)
+
+### LCD Display
+![LCD](hardware/components/lcd.jpg)
+
+## Circuit Diagram
+
+![Circuit Diagram](hardware/circuit-diagrams/attendx-circuit.png)
